@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Testes / cobertura
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+
+# Variáveis de ambiente
+.env
